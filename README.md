@@ -12,7 +12,7 @@ Panwar, B., and Raghava, G. P. S. Identification of protein-interacting nucleoti
 
 https://doi.org/10.1016/j.ygeno.2015.01.005
 
-This tool and dataset is also available on Zenodo at 
+This tool and dataset is also available on Zenodo at https://doi.org/10.5281/zenodo.20199364
 
 
 ## About the Research
